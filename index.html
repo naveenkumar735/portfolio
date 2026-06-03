@@ -1,0 +1,331 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Naveenkumar | Portfolio</title>
+  <link rel="stylesheet" href="style.css"/>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css"/>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar">
+    <div class="nav-logo">NK</div>
+    <ul class="nav-links">
+      <li><a href="#about">About</a></li>
+      <li><a href="#education">Education</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#internship">Internship</a></li>
+      <li><a href="#certifications">Certifications</a></li>
+      <li><a href="#coding">Coding</a></li>
+      <li><a href="#contact">Contact</a></li>
+    </ul>
+    <div class="hamburger" id="hamburger">
+      <span></span><span></span><span></span>
+    </div>
+  </nav>
+
+  <!-- Hero -->
+  <section class="hero" id="about">
+    <div class="hero-content">
+      <p class="hero-greeting">Hi, I'm</p>
+      <h1 class="hero-name">Naveenkumar</h1>
+      <h2 class="hero-role typed-text" id="typed"></h2>
+      <p class="hero-desc">A passionate full-stack developer building real-world solutions with modern web technologies.</p>
+      <div class="hero-btns">
+        <a href="#projects" class="btn btn-primary">View Projects</a>
+        <a href="#contact" class="btn btn-outline">Contact Me</a>
+      </div>
+    </div>
+    <div class="hero-graphic">
+      <div class="avatar-circle">
+        <span>NK</span>
+      </div>
+    </div>
+  </section>
+
+  <!-- Education -->
+  <section class="section" id="education">
+    <h2 class="section-title">Education</h2>
+    <div class="timeline">
+
+      <div class="timeline-item">
+        <div class="timeline-icon"><i class="fas fa-university"></i></div>
+        <div class="timeline-card">
+          <span class="badge">2024 – 2028</span>
+          <h3>Sri Eshwar College of Engineering</h3>
+          <p class="sub">B.E – IIIrd Semester</p>
+          <p class="grade"><i class="fas fa-star"></i> CGPA: 7.20</p>
+        </div>
+      </div>
+
+      <div class="timeline-item">
+        <div class="timeline-icon"><i class="fas fa-school"></i></div>
+        <div class="timeline-card">
+          <span class="badge">2022 – 2024</span>
+          <h3>SVV Matriculation Higher Secondary School</h3>
+          <p class="sub">Higher Secondary (12th)</p>
+          <p class="grade"><i class="fas fa-star"></i> 88.2%</p>
+        </div>
+      </div>
+
+      <div class="timeline-item">
+        <div class="timeline-icon"><i class="fas fa-school"></i></div>
+        <div class="timeline-card">
+          <span class="badge">2021 – 2022</span>
+          <h3>SVV Matriculation Higher Secondary School</h3>
+          <p class="sub">Secondary (10th)</p>
+          <p class="grade"><i class="fas fa-star"></i> 86.7%</p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Skills -->
+  <section class="section section-alt" id="skills">
+    <h2 class="section-title">Technical Skills</h2>
+    <div class="skills-grid">
+
+      <div class="skill-card">
+        <div class="skill-icon"><i class="fas fa-code"></i></div>
+        <h4>Languages</h4>
+        <div class="tags">
+          <span>C</span><span>C++</span><span>Java</span><span>HTML</span><span>CSS</span>
+        </div>
+      </div>
+
+      <div class="skill-card">
+        <div class="skill-icon"><i class="fas fa-layer-group"></i></div>
+        <h4>Frameworks</h4>
+        <div class="tags">
+          <span>React.js</span><span>Spring Boot</span><span>Node.js</span><span>Express.js</span><span>Flask</span><span>Tailwind CSS</span>
+        </div>
+      </div>
+
+      <div class="skill-card">
+        <div class="skill-icon"><i class="fas fa-database"></i></div>
+        <h4>Database</h4>
+        <div class="tags">
+          <span>MongoDB</span><span>MySQL</span><span>SQLite</span><span>SQL</span>
+        </div>
+      </div>
+
+      <div class="skill-card">
+        <div class="skill-icon"><i class="fas fa-tools"></i></div>
+        <h4>Tools</h4>
+        <div class="tags">
+          <span>Git</span><span>GitHub</span><span>Postman</span><span>AWS</span><span>Vite</span>
+        </div>
+      </div>
+
+      <div class="skill-card">
+        <div class="skill-icon"><i class="fas fa-brain"></i></div>
+        <h4>Core Concepts</h4>
+        <div class="tags">
+          <span>DSA</span><span>OOP</span><span>DBMS</span><span>CN</span><span>REST APIs</span><span>JWT</span><span>MVC</span>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Projects -->
+  <section class="section" id="projects">
+    <h2 class="section-title">Projects</h2>
+    <div class="projects-grid">
+
+      <div class="project-card">
+        <div class="project-header">
+          <i class="fas fa-dumbbell project-icon"></i>
+          <span class="project-date">2025</span>
+        </div>
+        <h3>Fitness Tracking Web App</h3>
+        <p>Full-stack fitness tracking app with secure authentication and personalized dashboards. RESTful backend with JWT + bcrypt, responsive React frontend.</p>
+        <div class="tags">
+          <span>React</span><span>Node.js</span><span>Express</span><span>MongoDB</span><span>JWT</span>
+        </div>
+      </div>
+
+      <div class="project-card">
+        <div class="project-header">
+          <i class="fas fa-building project-icon"></i>
+          <span class="project-date">Feb 2025</span>
+        </div>
+        <h3>Hostel Management System</h3>
+        <p>Automates hostel operations — student registration, room allocation, fee tracking, attendance, and complaint management via RESTful APIs.</p>
+        <div class="tags">
+          <span>Python</span><span>Flask</span><span>React</span><span>SQLite</span><span>Tailwind</span><span>JWT</span>
+        </div>
+      </div>
+
+      <div class="project-card">
+        <div class="project-header">
+          <i class="fas fa-vote-yea project-icon"></i>
+          <span class="project-date">Oct 2025</span>
+        </div>
+        <h3>SecureVote – Digital Voting Platform</h3>
+        <p>Secure digital voting with JWT authentication, role-based access (Admin, Officer, Voter), real-time results, and duplicate-vote prevention.</p>
+        <div class="tags">
+          <span>Java</span><span>Spring Boot</span><span>MySQL</span><span>JWT</span><span>HTML/CSS/JS</span>
+        </div>
+      </div>
+
+      <div class="project-card">
+        <div class="project-header">
+          <i class="fas fa-shopping-cart project-icon"></i>
+          <span class="project-date">Dec 2024</span>
+        </div>
+        <h3>E-Commerce Website</h3>
+        <p>Full-stack e-commerce platform with responsive UI, user authentication, product catalog, shopping cart, and streamlined order processing.</p>
+        <div class="tags">
+          <span>HTML</span><span>CSS</span><span>JavaScript</span>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Internship -->
+  <section class="section section-alt" id="internship">
+    <h2 class="section-title">Internship Experience</h2>
+    <div class="internship-card">
+      <div class="internship-header">
+        <div>
+          <h3>Full Stack Developer Intern</h3>
+          <p class="company"><i class="fas fa-building"></i> Aptitude Guru Hem &nbsp;|&nbsp; <i class="fas fa-calendar"></i> 2025</p>
+        </div>
+        <span class="badge-green">Internship</span>
+      </div>
+      <p>Developed a full-stack fitness tracking web application with secure authentication and personalized dashboards. Built RESTful backend using Express.js and MongoDB with JWT authentication and bcrypt encryption. Created a responsive React frontend with Vite, React Router, and Axios. Features include user registration/login, real-time fitness statistics, and profile management following MVC architecture.</p>
+      <div class="internship-skills">
+        <div>
+          <strong>Frontend:</strong>
+          <div class="tags"><span>ReactJS (Vite)</span><span>React Router</span><span>Axios</span><span>Responsive UI</span></div>
+        </div>
+        <div>
+          <strong>Backend:</strong>
+          <div class="tags"><span>Node.js</span><span>Express.js</span><span>REST APIs</span><span>MVC</span></div>
+        </div>
+        <div>
+          <strong>Database:</strong>
+          <div class="tags"><span>MongoDB</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Certifications -->
+  <section class="section" id="certifications">
+    <h2 class="section-title">Certifications</h2>
+    <div class="cert-grid">
+
+      <div class="cert-card">
+        <i class="fas fa-certificate cert-icon"></i>
+        <div>
+          <h4>Java Programming</h4>
+          <p>Oracle &nbsp;·&nbsp; 2025</p>
+        </div>
+      </div>
+
+      <div class="cert-card">
+        <i class="fas fa-certificate cert-icon"></i>
+        <div>
+          <h4>Data Structures using C and C++</h4>
+          <p>Udemy &nbsp;·&nbsp; 2025</p>
+        </div>
+      </div>
+
+      <div class="cert-card">
+        <i class="fas fa-certificate cert-icon"></i>
+        <div>
+          <h4>Completion of C++ Training</h4>
+          <p>IIT Bombay &nbsp;·&nbsp; 2025</p>
+        </div>
+      </div>
+
+      <div class="cert-card">
+        <i class="fas fa-certificate cert-icon"></i>
+        <div>
+          <h4>Completion of C Training</h4>
+          <p>IIT Bombay &nbsp;·&nbsp; 2025</p>
+        </div>
+      </div>
+
+      <div class="cert-card">
+        <i class="fas fa-certificate cert-icon"></i>
+        <div>
+          <h4>SQL (Basic + Intermediate)</h4>
+          <p>HackerRank &nbsp;·&nbsp; 2025</p>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Coding Profiles -->
+  <section class="section section-alt" id="coding">
+    <h2 class="section-title">Coding Profiles</h2>
+    <div class="coding-grid">
+
+      <div class="coding-card">
+        <div class="coding-logo leetcode">LC</div>
+        <div class="coding-info">
+          <h4>LeetCode</h4>
+          <ul>
+            <li><i class="fas fa-trophy"></i> Max Rating: <strong>1500</strong></li>
+            <li><i class="fas fa-globe"></i> Global Rank: <strong>2,238,747</strong></li>
+            <li><i class="fas fa-check-circle"></i> Problems Solved: <strong>80</strong></li>
+          </ul>
+          <a href="#" class="profile-link">View Profile <i class="fas fa-external-link-alt"></i></a>
+        </div>
+      </div>
+
+      <div class="coding-card">
+        <div class="coding-logo skillrack">SR</div>
+        <div class="coding-info">
+          <h4>SkillRack</h4>
+          <ul>
+            <li><i class="fas fa-globe"></i> Global Rank: <strong>476,189</strong></li>
+            <li><i class="fas fa-check-circle"></i> Problems Solved: <strong>1200</strong></li>
+          </ul>
+          <a href="#" class="profile-link">View Profile <i class="fas fa-external-link-alt"></i></a>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <!-- Contact -->
+  <section class="section" id="contact">
+    <h2 class="section-title">Contact Me</h2>
+    <div class="contact-wrapper">
+      <div class="contact-info">
+        <p>I'm open to internships, collaborations, and full-time opportunities. Feel free to reach out!</p>
+        <div class="contact-links">
+          <a href="mailto:your@email.com"><i class="fas fa-envelope"></i> your@email.com</a>
+          <a href="https://github.com/" target="_blank"><i class="fab fa-github"></i> GitHub</a>
+          <a href="https://linkedin.com/" target="_blank"><i class="fab fa-linkedin"></i> LinkedIn</a>
+        </div>
+      </div>
+      <form class="contact-form" id="contactForm">
+        <input type="text" placeholder="Your Name" required/>
+        <input type="email" placeholder="Your Email" required/>
+        <textarea rows="4" placeholder="Your Message" required></textarea>
+        <button type="submit" class="btn btn-primary">Send Message <i class="fas fa-paper-plane"></i></button>
+        <p class="form-msg" id="formMsg"></p>
+      </form>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <p>Designed & Built by <strong>Naveenkumar</strong> &copy; 2025</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
